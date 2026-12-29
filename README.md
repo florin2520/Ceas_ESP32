@@ -15,6 +15,16 @@ Ceas de birou cu ESP32-C3, afișaj LED cu patru cifre și interfață web local�
 
 După sincronizare, apasă scurt SW1 pentru a selecta ora, data sau temperatura. SW2 reia ciclul automat. Ține ambele butoane 3 secunde pentru meniu. În aceeași rețea, deschide `http://ceas.local/` sau folosește adresa IP a ceasului.
 
+## Interfața web
+
+Capturi din versiunea v1.1.0-dev.3, cu adrese de rețea de exemplu. Apasă pe o imagine pentru a o vedea la dimensiunea originală.
+
+| Configurare ceas și alarmă | Hardware Test |
+| --- | --- |
+| [![Setări P01–P22](docs/web/configurare.png)](docs/web/configurare.png) | [![Teste hardware și ritmuri](docs/web/teste.png)](docs/web/teste.png) |
+
+[Configurare rețea](docs/web/retea.png) · [System Status](docs/web/stare.png) · [Actualizare OTA](docs/web/actualizare.png)
+
 ## Fotografii
 
 <a href="foto_video/IMG20261115145333.jpg"><img src="foto_video/IMG20261115145333.jpg" alt="Ceas ESP32, fotografia 1" width="360"></a> <a href="foto_video/IMG20261115145346.jpg"><img src="foto_video/IMG20261115145346.jpg" alt="Ceas ESP32, fotografia 2" width="360"></a>
