@@ -1,0 +1,9 @@
+# Ceas_ESP32, Flash de 4 MiB. Tabela se află la 0x8000.
+# Nume,    Tip,  Subtip,   Adresă,  Dimensiune, Opțiuni
+nvs,       data, nvs,      0x009000, 0x010000,
+nvs_keys,  data, nvs_keys, 0x019000, 0x001000, encrypted
+otadata,   data, ota,      0x01A000, 0x002000,
+# Partiție dedicată credențialelor, criptată de NVS cu chei derivate HMAC.
+wifi_nvs,  data, nvs,      0x01C000, 0x004000,
+ota_0,     app,  ota_0,    0x020000, 0x1F0000,
+ota_1,     app,  ota_1,    0x210000, 0x1F0000,
